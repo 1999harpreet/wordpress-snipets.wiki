@@ -1,9 +1,4 @@
-<html>
-<body>
-<!--StartFragment-->
-
 <div class="ap_right_box">
---
   | <div class="inner_box">
   | <div class="ap_breadCrumbs">
   | <p>
@@ -1048,6 +1043,3 @@
   | </div>
   | </div>
 
-<!--EndFragment-->
-</body>
-</html>
